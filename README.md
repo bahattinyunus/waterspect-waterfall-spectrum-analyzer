@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 ﻿# 📡 WATERSPECT: İleri Seviye Spektrum Analiz ve Sinyal İşleme Mimarisi
 
 ![WATERSPECT Banner](assets/banner.png)
